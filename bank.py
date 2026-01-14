@@ -39,7 +39,7 @@ class Accout:
     acc1=Account(38888,3773)
     acc1.debit(1000)
     acc1.credit(400)
-    
+
 del acc1  ###delete an object from a class
 
 class Bank:
@@ -52,3 +52,14 @@ acc1.acc_no
 print(acc1.acc_no)
 acc1.acc_pass
 print(acc1.acc_pass)
+
+class Bank:
+    def __init__(self,acc_no,acc_pass):
+        self.acc_no=acc_no
+        self.__acc_pass=acc_pass
+
+s1= Bank("12,ab")
+s1.acc_no
+print(s1.acc_no)
+s1.acc_pass
+print(s1.acc_pass)
