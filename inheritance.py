@@ -36,13 +36,13 @@ class Bmw (ToyotaCar):
 car3=Bmw("diesel")    
 car.start
 
-class person:
+class Person:
    name = "murtaza"
 
-class person:
-    @classmethod
-    def changename(cls,name):
+   @classmethod
+   def changeName(cls,name):
         cls.name = name
-p1 = person() 
-p1.changename("murtaza")
-print(p1.name)
+
+p1 = Person() 
+p1.changeName("murtaza")
+print(Person.name)
